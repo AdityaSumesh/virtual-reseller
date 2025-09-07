@@ -1,0 +1,21 @@
+category,brand,condition,purchase_price,resale_price
+Shoes,Nike,Used,40,70
+Shoes,Adidas,New,60,100
+Shoes,Puma,Used,35,55
+Shoes,Nike,New,80,130
+Clothes,Levi's,Used,15,35
+Clothes,Zara,New,25,55
+Clothes,H&M,Used,12,25
+Clothes,Gucci,New,200,350
+Electronics,Samsung,Used,120,180
+Electronics,Apple,New,500,750
+Electronics,Sony,Used,150,220
+Electronics,LG,New,300,450
+Accessories,Ray-Ban,Used,50,90
+Accessories,Fossil,New,80,150
+Accessories,Casio,Used,30,60
+Accessories,Michael Kors,New,120,200
+Books,Harry Potter,Used,10,25
+Books,Rich Dad Poor Dad,New,15,40
+Books,The Alchemist,Used,8,20
+Books,Atomic Habits,New,20,50
